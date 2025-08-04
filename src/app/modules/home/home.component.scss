@@ -1,0 +1,36 @@
+/* src/app/home/home.component.scss */
+
+:host {
+  display: block; // Garante que o componente ocupe o espaço necessário
+  height: calc(
+    100vh - 64px
+  ); // Ocupa a altura total da tela menos a altura do header
+  display: flex; // Habilita o Flexbox
+  justify-content: center; // Centraliza o conteúdo horizontalmente
+  align-items: center; // Centraliza o conteúdo verticalmente
+  text-align: center; // Centraliza o texto dentro dos elementos
+}
+
+.title {
+  font-size: 3rem; // Tamanho grande para o título
+  font-weight: 300; // Peso da fonte mais leve para um visual moderno
+  color: #3f51b5; // Usando a cor primária do Angular Material
+  margin: 0; // Remove a margem padrão para controle total
+}
+
+.subtitle {
+  font-size: 1.5rem; // Tamanho menor para o subtítulo
+  font-weight: 400; // Peso da fonte normal
+  color: #607d8b; // Uma cor secundária para contraste
+  margin-top: 10px; // Espaço acima do subtítulo
+}
+
+// Estilo para telas menores
+@media (max-width: 600px) {
+  .title {
+    font-size: 2rem;
+  }
+  .subtitle {
+    font-size: 1.2rem;
+  }
+}

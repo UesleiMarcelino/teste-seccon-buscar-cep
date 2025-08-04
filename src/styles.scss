@@ -1,0 +1,50 @@
+/* You can add global styles to this file, and also import other style files */
+
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}
+
+// Estilo para o toast de aviso (CEP não encontrado)
+.warning-snackbar {
+  background: #ffc107; /* Cor amarela de aviso */
+  color: #333;
+}
+
+// Estilo para o toast de erro (erro na requisição)
+.error-snackbar {
+  background: #f44336; /* Cor vermelha de erro */
+  color: white;
+}
+
+/* src/styles.scss */
+
+/* src/styles.scss */
+
+// Estilo para o menu (mat-toolbar)
+.app-toolbar {
+  background-color: #670000 !important;
+  color: white !important;
+}
+
+// Estilo para todos os botões com a cor primária
+// O seletor .mat-mdc-raised-button.mat-primary tem prioridade
+.mat-mdc-raised-button.mat-primary {
+  background-color: #d7dbdd;
+  color: #333; // Cor do texto para garantir contraste
+}
+
+// Estilo para o efeito hover nos botões
+.mat-mdc-raised-button.mat-primary:hover {
+  background-color: darken(#d7dbdd, 6%); // Escurece a cor em 6%
+}
+
+// Estilo para os botões internos dos formulários (cantos arredondados)
+// O seletor "form" garante que apenas os botões dentro de formulários serão afetados.
+form .mat-mdc-raised-button {
+  border-radius: 20px;
+}

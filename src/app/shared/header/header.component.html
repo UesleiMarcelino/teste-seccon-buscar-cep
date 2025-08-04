@@ -1,0 +1,20 @@
+<mat-toolbar color="primary" class="app-toolbar">
+  <a routerLink="/home" class="logo-link">
+    <img src="assets/logo.png" alt="Logo da Aplicação" class="app-logo" />
+  </a>
+
+  <span class="spacer"></span>
+
+  <a mat-button routerLink="/home" routerLinkActive="active" class="nav-item"
+    >Home</a
+  >
+
+  <button mat-button [matMenuTriggerFor]="enderecosMenu" class="nav-item">
+    Endereços
+  </button>
+  <mat-menu #enderecosMenu="matMenu">
+    <a mat-menu-item routerLink="/cep" routerLinkActive="active"
+      >Buscar Endereços</a
+    >
+  </mat-menu>
+</mat-toolbar>

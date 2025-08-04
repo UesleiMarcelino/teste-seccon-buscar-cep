@@ -1,0 +1,37 @@
+<div class="busca-cep-container">
+  <h2 class="title">Busca de Endereço por CEP</h2>
+
+  <div class="form-wrapper">
+    <form [formGroup]="cepForm" (ngSubmit)="buscarCep()">
+      <div class="form-row">
+        <mat-form-field appearance="outline" class="cep-input">
+          <mat-label>Digite o CEP</mat-label>
+          <input
+            matInput
+            placeholder="00000-000"
+            formControlName="cep"
+            mask="00000-000"
+            [dropSpecialCharacters]="false"
+          />
+          <mat-hint>Formato: 00000-000</mat-hint>
+          <mat-error *ngIf="cepForm.get('cep')?.hasError('required')"
+            >O CEP é obrigatório</mat-error
+          >
+          <mat-error *ngIf="cepForm.get('cep')?.hasError('pattern')"
+            >CEP inválido</mat-error
+          >
+        </mat-form-field>
+
+        <button
+          mat-raised-button
+          type="submit"
+          [disabled]="cepForm.invalid"
+          class="search-button"
+        >
+          <mat-icon>search</mat-icon>
+          Buscar
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,36 @@
+/* src/app/shared/header/header.component.scss */
+
+.app-toolbar {
+  padding: 0 24px; /* Adiciona espaçamento nas laterais da toolbar */
+}
+
+.logo-link {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.app-logo {
+  height: 63px; /* Define a altura da logo */
+}
+
+.spacer {
+  flex-grow: 1; /* Ocupa o espaço restante, empurrando os menus para a direita */
+}
+
+.nav-item {
+  margin: 0 8px; /* Adiciona espaçamento entre os botões do menu */
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.nav-item.active {
+  /* Estilo para o item de navegação ativo */
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Estilo para o mat-menu */
+.mat-menu-panel {
+  box-shadow: 0 3px 5px -1px rgba(0, 0, 0, 0.2),
+    0 6px 10px 0 rgba(0, 0, 0, 0.14), 0 1px 18px 0 rgba(0, 0, 0, 0.12);
+}
